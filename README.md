@@ -1,86 +1,38 @@
-# Deep Learning
+# 1.2 Regression
 
-This repository contains my implementations and exercises developed throughout a Deep Learning course. The notebooks focus on implementing fundamental algorithms and concepts from scratch using Python and NumPy.
+## Overview
 
-> **Note:** The lecture slides used during the course are not included in this repository because they are protected by copyright. Only my original implementations and solutions are shared.
+This notebook introduces the fundamentals of linear regression using a simple one-dimensional dataset. A linear model is implemented from scratch, and its parameters are manually adjusted to understand how they affect the quality of the fit.
 
-## 📚 Topics Covered
+The notebook also introduces the least-squares loss function and visualizes the loss surface to illustrate how different parameter values influence the model performance.
 
-* Mathematical Foundations
-* NumPy for Deep Learning
-* Shallow Neural Networks
-* Deep Neural Networks
-* Matrix Formulation of Neural Networks
-* Activation Functions
+## Topics Covered
 
-  * ReLU
-  * Sigmoid
-* Gaussian Distribution
-* Bernoulli Distribution
-* Maximum Likelihood Estimation (MLE)
-* Loss Functions
+- Linear regression
+- Linear model implementation
+- Model prediction
+- Least-squares loss function
+- Manual parameter tuning
+- Loss function visualization
+- Loss surface (heatmap)
 
-  * Sum of Squared Errors (SSE)
-  * Negative Log-Likelihood (NLL)
-* Binary Classification
-* Probabilistic Models
-* Optimization Fundamentals
+## Requirements
 
-Additional topics will be added as the course progresses.
+- Python 3
+- NumPy
+- Matplotlib
+- Jupyter Notebook
 
----
+## Learning Outcomes
 
-## 🛠️ Technologies
+After completing this notebook, you will be able to:
 
-* Python 3
-* NumPy
-* Matplotlib
-* Jupyter Notebook
+- Implement a simple linear regression model.
+- Generate predictions from a linear model.
+- Compute the least-squares loss.
+- Understand the effect of the intercept and slope on the model.
+- Visualize the loss function for different parameter values.
 
----
+## Purpose
 
-## 📂 Repository Structure
-
-```text
-
-├── 1.1 Math Warmup.ipynb
-├── 1.2 Regresion.ipynb
-├── 2.1 Shallow Neural Networks.ipynb
-├── 2.2 Composing Neural Networks.ipynb
-├── 2.3 Deep Neural Networks.ipynb
-├── 2.4.1 Loss function I.ipynb
-├── 2.4.2 Loss function II.ipynb
-├── TAREA 2.4.3 Loss function I.ipynb
-├── 3.1 Optimization_I.ipynb
-├── 4.1 Descenso_Gradiente.ipynb
-├── 4.2 Descenso_Gradiente_Estocastico.ipynb
-├── 4.3 Momentum.ipynb
-├── 4.4 Adam.ipynb
-```
-
----
-
-## 🎯 Learning Objectives
-
-* Build neural networks from scratch.
-* Understand matrix-based implementations of neural networks.
-* Implement common activation functions.
-* Develop probabilistic models for machine learning.
-* Implement and analyze different loss functions.
-* Understand binary classification using probabilistic approaches.
-* Gain practical experience with Deep Learning algorithms using Python.
-
----
-
-## 👨‍💻 Author
-
-**Dr. Antonio Navarrete Guzmán**
-
-Professor and Researcher
-
-* Instituto Tecnológico de Tepic
-* Universidad Autónoma de Nayarit
-
----
-
-This repository is continuously updated as new topics are covered throughout the course.
+The purpose of this notebook is to introduce linear regression and the concept of loss functions, providing the foundation for optimization methods presented in later chapters.
