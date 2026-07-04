@@ -1,86 +1,39 @@
-# Deep Learning
+# 2.2 Composing Neural Networks
 
-This repository contains my implementations and exercises developed throughout a Deep Learning course. The notebooks focus on implementing fundamental algorithms and concepts from scratch using Python and NumPy.
+## Overview
 
-> **Note:** The lecture slides used during the course are not included in this repository because they are protected by copyright. Only my original implementations and solutions are shared.
+This notebook explores how shallow neural networks can be composed to build more expressive models. By feeding the output of one network into another, it demonstrates how neural network composition increases the number of linear regions and enables the representation of increasingly complex piecewise linear functions.
 
-## 📚 Topics Covered
+The notebook emphasizes intuition through visualization and manual experimentation with network parameters.
 
-* Mathematical Foundations
-* NumPy for Deep Learning
-* Shallow Neural Networks
-* Deep Neural Networks
-* Matrix Formulation of Neural Networks
-* Activation Functions
+## Topics Covered
 
-  * ReLU
-  * Sigmoid
-* Gaussian Distribution
-* Bernoulli Distribution
-* Maximum Likelihood Estimation (MLE)
-* Loss Functions
+- Composition of shallow neural networks
+- ReLU activation function
+- Piecewise linear functions
+- Function composition
+- Effect of network parameters
+- Linear regions
+- Expressive power of deep networks
+- Visualization of composed networks
 
-  * Sum of Squared Errors (SSE)
-  * Negative Log-Likelihood (NLL)
-* Binary Classification
-* Probabilistic Models
-* Optimization Fundamentals
+## Requirements
 
-Additional topics will be added as the course progresses.
+- Python 3
+- NumPy
+- Matplotlib
+- Jupyter Notebook
 
----
+## Learning Outcomes
 
-## 🛠️ Technologies
+After completing this notebook, you will be able to:
 
-* Python 3
-* NumPy
-* Matplotlib
-* Jupyter Notebook
+- Understand how two shallow neural networks can be composed.
+- Explain how function composition increases model complexity.
+- Visualize the output of composed neural networks.
+- Analyze how parameter changes affect the composed function.
+- Understand why deeper neural networks can represent more complex functions using relatively few parameters.
 
----
+## Purpose
 
-## 📂 Repository Structure
-
-```text
-
-├── 1.1 Math Warmup.ipynb
-├── 1.2 Regresion.ipynb
-├── 2.1 Shallow Neural Networks.ipynb
-├── 2.2 Composing Neural Networks.ipynb
-├── 2.3 Deep Neural Networks.ipynb
-├── 2.4.1 Loss function I.ipynb
-├── 2.4.2 Loss function II.ipynb
-├── TAREA 2.4.3 Loss function I.ipynb
-├── 3.1 Optimization_I.ipynb
-├── 4.1 Descenso_Gradiente.ipynb
-├── 4.2 Descenso_Gradiente_Estocastico.ipynb
-├── 4.3 Momentum.ipynb
-├── 4.4 Adam.ipynb
-```
-
----
-
-## 🎯 Learning Objectives
-
-* Build neural networks from scratch.
-* Understand matrix-based implementations of neural networks.
-* Implement common activation functions.
-* Develop probabilistic models for machine learning.
-* Implement and analyze different loss functions.
-* Understand binary classification using probabilistic approaches.
-* Gain practical experience with Deep Learning algorithms using Python.
-
----
-
-## 👨‍💻 Author
-
-**Dr. Antonio Navarrete Guzmán**
-
-Professor and Researcher
-
-* Instituto Tecnológico de Tepic
-* Universidad Autónoma de Nayarit
-
----
-
-This repository is continuously updated as new topics are covered throughout the course.
+The purpose of this notebook is to introduce the concept of function composition in neural networks and to illustrate how increasing network depth improves the expressive power of the model before studying deep neural network architectures.
