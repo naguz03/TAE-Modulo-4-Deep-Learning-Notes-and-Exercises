@@ -1,86 +1,39 @@
-# Deep Learning
+# 2.3 Deep Neural Networks
 
-This repository contains my implementations and exercises developed throughout a Deep Learning course. The notebooks focus on implementing fundamental algorithms and concepts from scratch using Python and NumPy.
+## Overview
 
-> **Note:** The lecture slides used during the course are not included in this repository because they are protected by copyright. Only my original implementations and solutions are shared.
+This notebook extends the concepts introduced in shallow neural networks by constructing deep neural networks with multiple hidden layers. It demonstrates how deep architectures can be represented using matrix operations and how composing multiple layers increases the expressive power of the model.
 
-## 📚 Topics Covered
+The notebook also introduces the matrix formulation of neural networks, providing a foundation for efficient implementations used in modern deep learning frameworks.
 
-* Mathematical Foundations
-* NumPy for Deep Learning
-* Shallow Neural Networks
-* Deep Neural Networks
-* Matrix Formulation of Neural Networks
-* Activation Functions
+## Topics Covered
 
-  * ReLU
-  * Sigmoid
-* Gaussian Distribution
-* Bernoulli Distribution
-* Maximum Likelihood Estimation (MLE)
-* Loss Functions
+- Deep Neural Networks
+- ReLU Activation Function
+- Matrix Representation of Neural Networks
+- Weight and Bias Matrices
+- Forward Propagation
+- Network Composition
+- Multi-Layer Architectures
+- Matrix-Based Implementation
 
-  * Sum of Squared Errors (SSE)
-  * Negative Log-Likelihood (NLL)
-* Binary Classification
-* Probabilistic Models
-* Optimization Fundamentals
+## Requirements
 
-Additional topics will be added as the course progresses.
+- Python 3
+- NumPy
+- Matplotlib
+- Jupyter Notebook
 
----
+## Learning Outcomes
 
-## 🛠️ Technologies
+After completing this notebook, you will be able to:
 
-* Python 3
-* NumPy
-* Matplotlib
-* Jupyter Notebook
+- Understand the architecture of deep neural networks.
+- Represent neural networks using matrix notation.
+- Implement forward propagation through multiple hidden layers.
+- Understand how matrix operations simplify neural network computations.
+- Build deep networks with arbitrary numbers of inputs, hidden layers, and outputs.
 
----
+## Purpose
 
-## 📂 Repository Structure
-
-```text
-
-├── 1.1 Math Warmup.ipynb
-├── 1.2 Regresion.ipynb
-├── 2.1 Shallow Neural Networks.ipynb
-├── 2.2 Composing Neural Networks.ipynb
-├── 2.3 Deep Neural Networks.ipynb
-├── 2.4.1 Loss function I.ipynb
-├── 2.4.2 Loss function II.ipynb
-├── TAREA 2.4.3 Loss function I.ipynb
-├── 3.1 Optimization_I.ipynb
-├── 4.1 Descenso_Gradiente.ipynb
-├── 4.2 Descenso_Gradiente_Estocastico.ipynb
-├── 4.3 Momentum.ipynb
-├── 4.4 Adam.ipynb
-```
-
----
-
-## 🎯 Learning Objectives
-
-* Build neural networks from scratch.
-* Understand matrix-based implementations of neural networks.
-* Implement common activation functions.
-* Develop probabilistic models for machine learning.
-* Implement and analyze different loss functions.
-* Understand binary classification using probabilistic approaches.
-* Gain practical experience with Deep Learning algorithms using Python.
-
----
-
-## 👨‍💻 Author
-
-**Dr. Antonio Navarrete Guzmán**
-
-Professor and Researcher
-
-* Instituto Tecnológico de Tepic
-* Universidad Autónoma de Nayarit
-
----
-
-This repository is continuously updated as new topics are covered throughout the course.
+The purpose of this notebook is to introduce the matrix formulation of deep neural networks and demonstrate how multiple hidden layers can be efficiently implemented using linear algebra.
