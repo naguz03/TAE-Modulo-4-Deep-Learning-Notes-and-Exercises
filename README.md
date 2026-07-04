@@ -1,86 +1,40 @@
-# Deep Learning
+# 2.4.3 Loss Function III
 
-This repository contains my implementations and exercises developed throughout a Deep Learning course. The notebooks focus on implementing fundamental algorithms and concepts from scratch using Python and NumPy.
+## Overview
 
-> **Note:** The lecture slides used during the course are not included in this repository because they are protected by copyright. Only my original implementations and solutions are shared.
+This notebook extends probabilistic loss functions to multiclass classification problems. A shallow neural network is used to produce multiple outputs, which are converted into class probabilities using the Softmax activation function.
 
-## 📚 Topics Covered
+The notebook implements the categorical distribution, likelihood, and negative log-likelihood (NLL) from scratch to demonstrate how probabilistic models are used to train multiclass classifiers.
 
-* Mathematical Foundations
-* NumPy for Deep Learning
-* Shallow Neural Networks
-* Deep Neural Networks
-* Matrix Formulation of Neural Networks
-* Activation Functions
+## Topics Covered
 
-  * ReLU
-  * Sigmoid
-* Gaussian Distribution
-* Bernoulli Distribution
-* Maximum Likelihood Estimation (MLE)
-* Loss Functions
+- Multiclass Classification
+- Shallow Neural Networks
+- Softmax Activation Function
+- Categorical Distribution
+- Likelihood
+- Negative Log-Likelihood (NLL)
+- Maximum Likelihood Estimation (MLE)
+- Multiclass Probabilistic Models
 
-  * Sum of Squared Errors (SSE)
-  * Negative Log-Likelihood (NLL)
-* Binary Classification
-* Probabilistic Models
-* Optimization Fundamentals
+## Requirements
 
-Additional topics will be added as the course progresses.
+- Python 3
+- NumPy
+- Matplotlib
+- Jupyter Notebook
 
----
+## Learning Outcomes
 
-## 🛠️ Technologies
+After completing this notebook, you will be able to:
 
-* Python 3
-* NumPy
-* Matplotlib
-* Jupyter Notebook
+- Understand multiclass classification from a probabilistic perspective.
+- Implement the Softmax activation function.
+- Compute categorical probabilities.
+- Implement the categorical likelihood and negative log-likelihood.
+- Explain why the negative log-likelihood is the standard loss function for multiclass classification.
+- Interpret the output probabilities of a multiclass neural network.
 
----
+## Purpose
 
-## 📂 Repository Structure
-
-```text
-
-├── 1.1 Math Warmup.ipynb
-├── 1.2 Regresion.ipynb
-├── 2.1 Shallow Neural Networks.ipynb
-├── 2.2 Composing Neural Networks.ipynb
-├── 2.3 Deep Neural Networks.ipynb
-├── 2.4.1 Loss function I.ipynb
-├── 2.4.2 Loss function II.ipynb
-├── TAREA 2.4.3 Loss function I.ipynb
-├── 3.1 Optimization_I.ipynb
-├── 4.1 Descenso_Gradiente.ipynb
-├── 4.2 Descenso_Gradiente_Estocastico.ipynb
-├── 4.3 Momentum.ipynb
-├── 4.4 Adam.ipynb
-```
-
----
-
-## 🎯 Learning Objectives
-
-* Build neural networks from scratch.
-* Understand matrix-based implementations of neural networks.
-* Implement common activation functions.
-* Develop probabilistic models for machine learning.
-* Implement and analyze different loss functions.
-* Understand binary classification using probabilistic approaches.
-* Gain practical experience with Deep Learning algorithms using Python.
-
----
-
-## 👨‍💻 Author
-
-**Dr. Antonio Navarrete Guzmán**
-
-Professor and Researcher
-
-* Instituto Tecnológico de Tepic
-* Universidad Autónoma de Nayarit
-
----
-
-This repository is continuously updated as new topics are covered throughout the course.
+The purpose of this notebook is to introduce probabilistic loss functions for multiclass classification and demonstrate how Softmax and the categorical distribution are used to train neural networks for multi-class prediction tasks.
