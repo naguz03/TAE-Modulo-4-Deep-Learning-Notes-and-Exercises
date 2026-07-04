@@ -1,34 +1,25 @@
 # Deep Learning
 
-This repository contains my implementations and exercises developed throughout a Deep Learning course. The notebooks focus on implementing fundamental algorithms and concepts from scratch using Python and NumPy.
+This repository contains my implementations, exercises, and notes developed while studying Deep Learning. The notebooks follow the progression of the course, starting with the mathematical foundations and linear regression, and continuing through neural networks, loss functions, optimization algorithms, and modern gradient-based optimization methods.
 
-> **Note:** The lecture slides used during the course are not included in this repository because they are protected by copyright. Only my original implementations and solutions are shared.
+The objective of this repository is to reinforce the theoretical concepts by implementing the algorithms from scratch in Python, without relying on high-level deep learning frameworks. Each notebook includes explanations, numerical experiments, visualizations, and practical implementations to better understand the underlying mathematics and optimization techniques used in deep learning.
 
 ## 📚 Topics Covered
 
-* Mathematical Foundations
-* NumPy for Deep Learning
-* Shallow Neural Networks
-* Deep Neural Networks
-* Matrix Formulation of Neural Networks
-* Activation Functions
-
-  * ReLU
-  * Sigmoid
-* Gaussian Distribution
-* Bernoulli Distribution
+* Mathematical foundations for Deep Learning
+* Linear regression
+* Shallow neural networks
+* Deep neural networks
+* Neural network composition
+* Gaussian, Bernoulli, and Categorical probability distributions
+* Loss functions for regression and classification
 * Maximum Likelihood Estimation (MLE)
-* Loss Functions
-
-  * Sum of Squared Errors (SSE)
-  * Negative Log-Likelihood (NLL)
-* Binary Classification
-* Probabilistic Models
-* Optimization Fundamentals
-
-Additional topics will be added as the course progresses.
-
----
+* Gradient Descent
+* Stochastic Gradient Descent (SGD)
+* Learning rate scheduling
+* Momentum optimization
+* Nesterov Accelerated Gradient (NAG)
+* Adaptive optimization with Adam
 
 ## 🛠️ Technologies
 
@@ -43,32 +34,34 @@ Additional topics will be added as the course progresses.
 
 ```text
 
+Deep-Learning/
+│
 ├── 1.1 Math Warmup.ipynb
-├── 1.2 Regresion.ipynb
+├── 1.2 Regression.ipynb
+│
 ├── 2.1 Shallow Neural Networks.ipynb
 ├── 2.2 Composing Neural Networks.ipynb
 ├── 2.3 Deep Neural Networks.ipynb
+│
 ├── 2.4.1 Loss function I.ipynb
 ├── 2.4.2 Loss function II.ipynb
 ├── TAREA 2.4.3 Loss function I.ipynb
+│
 ├── 3.1 Optimization_I.ipynb
+│
 ├── 4.1 Descenso_Gradiente.ipynb
 ├── 4.2 Descenso_Gradiente_Estocastico.ipynb
 ├── 4.3 Momentum.ipynb
 ├── 4.4 Adam.ipynb
+│
+└── README.md
 ```
 
 ---
 
 ## 🎯 Learning Objectives
 
-* Build neural networks from scratch.
-* Understand matrix-based implementations of neural networks.
-* Implement common activation functions.
-* Develop probabilistic models for machine learning.
-* Implement and analyze different loss functions.
-* Understand binary classification using probabilistic approaches.
-* Gain practical experience with Deep Learning algorithms using Python.
+This repository is intended for educational purposes and documents my learning process throughout a Deep Learning course. The implementations emphasize understanding the mathematical foundations of neural networks and optimization algorithms by building them step by step from first principles.
 
 ---
 
