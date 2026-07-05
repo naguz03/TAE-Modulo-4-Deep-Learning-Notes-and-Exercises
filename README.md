@@ -1,86 +1,38 @@
-# Deep Learning
+# 4.3 Momentum
 
-This repository contains my implementations and exercises developed throughout a Deep Learning course. The notebooks focus on implementing fundamental algorithms and concepts from scratch using Python and NumPy.
+## Overview
 
-> **Note:** The lecture slides used during the course are not included in this repository because they are protected by copyright. Only my original implementations and solutions are shared.
+This notebook introduces Momentum as an extension of Stochastic Gradient Descent (SGD) to improve optimization performance. Starting from the least-squares loss function and its gradient, the notebook implements both the classical Momentum algorithm and Nesterov Accelerated Gradient (NAG), illustrating how accumulated gradients accelerate convergence and reduce oscillations during training.
 
-## 📚 Topics Covered
+The optimization process is visualized over the loss surface to compare the behavior of different optimization strategies.
 
-* Mathematical Foundations
-* NumPy for Deep Learning
-* Shallow Neural Networks
-* Deep Neural Networks
-* Matrix Formulation of Neural Networks
-* Activation Functions
+## Topics Covered
 
-  * ReLU
-  * Sigmoid
-* Gaussian Distribution
-* Bernoulli Distribution
-* Maximum Likelihood Estimation (MLE)
-* Loss Functions
+- Loss Surface Visualization
+- Gradient Computation
+- Stochastic Gradient Descent (SGD)
+- Momentum Optimization
+- Nesterov Accelerated Gradient (NAG)
+- Optimization Trajectory
+- Convergence Analysis
 
-  * Sum of Squared Errors (SSE)
-  * Negative Log-Likelihood (NLL)
-* Binary Classification
-* Probabilistic Models
-* Optimization Fundamentals
+## Requirements
 
-Additional topics will be added as the course progresses.
+- Python 3
+- NumPy
+- Matplotlib
+- Jupyter Notebook
 
----
+## Learning Outcomes
 
-## 🛠️ Technologies
+After completing this notebook, you will be able to:
 
-* Python 3
-* NumPy
-* Matplotlib
-* Jupyter Notebook
+- Understand the limitations of standard SGD.
+- Implement the Momentum optimization algorithm.
+- Implement Nesterov Accelerated Gradient (NAG).
+- Compare the optimization trajectories of SGD, Momentum, and Nesterov.
+- Analyze how momentum improves convergence and reduces oscillations.
 
----
+## Purpose
 
-## 📂 Repository Structure
-
-```text
-
-├── 1.1 Math Warmup.ipynb
-├── 1.2 Regresion.ipynb
-├── 2.1 Shallow Neural Networks.ipynb
-├── 2.2 Composing Neural Networks.ipynb
-├── 2.3 Deep Neural Networks.ipynb
-├── 2.4.1 Loss function I.ipynb
-├── 2.4.2 Loss function II.ipynb
-├── TAREA 2.4.3 Loss function I.ipynb
-├── 3.1 Optimization_I.ipynb
-├── 4.1 Descenso_Gradiente.ipynb
-├── 4.2 Descenso_Gradiente_Estocastico.ipynb
-├── 4.3 Momentum.ipynb
-├── 4.4 Adam.ipynb
-```
-
----
-
-## 🎯 Learning Objectives
-
-* Build neural networks from scratch.
-* Understand matrix-based implementations of neural networks.
-* Implement common activation functions.
-* Develop probabilistic models for machine learning.
-* Implement and analyze different loss functions.
-* Understand binary classification using probabilistic approaches.
-* Gain practical experience with Deep Learning algorithms using Python.
-
----
-
-## 👨‍💻 Author
-
-**Dr. Antonio Navarrete Guzmán**
-
-Professor and Researcher
-
-* Instituto Tecnológico de Tepic
-* Universidad Autónoma de Nayarit
-
----
-
-This repository is continuously updated as new topics are covered throughout the course.
+The purpose of this notebook is to introduce momentum-based optimization methods and demonstrate how accumulated gradient information leads to faster and more stable convergence than standard Stochastic Gradient Descent.
