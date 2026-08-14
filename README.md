@@ -54,6 +54,9 @@ Deep-Learning/
 ├── 4.3 Momentum.ipynb
 ├── 4.4 Adam.ipynb
 │
+├── 6.1 Convolution 1D.ipynb
+├── 6.2 Convolution for MNIST.ipynb
+├── 6.3 Convolution 2D.ipynb
 └── README.md
 ```
 
