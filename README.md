@@ -20,6 +20,7 @@ The objective of this repository is to reinforce the theoretical concepts by imp
 * Momentum optimization
 * Nesterov Accelerated Gradient (NAG)
 * Adaptive optimization with Adam
+* Convolution 1D, 2D
 
 ## 🛠️ Technologies
 
